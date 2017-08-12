@@ -1,10 +1,10 @@
-petra, by default, incorporates the [BEM](https://en.bem.info/methodology/quick-start/) namespacing and structuring methodology, and takes some notes from the expanded [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) (BEM/[ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528 "Inverted Triangle CSS")) naming convention.
+petra, by default, incorporates the [BEM](https://en.bem.info/methodology/quick-start/) namespacing and structuring methodology, and takes some notes from the expanded [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) (BEM / [ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528 "Inverted Triangle CSS")) naming convention.
 
 These conventions are enforced and made accessible through configurable mixins and custom functions.
 
 ## properties/values
 
-Because the assumption is that petra will be compiled into compact or minified CSS, the source scss is formatted in scannable, well-spaced blocks of code. Properties within selector groups are organized (1) relationally, and (2) alphabetically\*; with one (1) empty line between relational groups. One (1) "Tab" is equal to 4 spaces. Values are indented to the same column depending on the property's nested level; e.g. for properties nested once within a single parent selector (to column 5) the values are indented to column 29 (generally 3-4 tabs), plus one (1) Tab per nested level.
+Because the assumption is that petra will be compiled into compact or minified CSS, the source scss is formatted in scannable, well-spaced blocks of code. Properties within selector groups are organized (1) relationally, and (2) alphabetically\*; with 1 empty line between relational groups. 1 "Tab" is equal to 4 spaces. Values are indented to the same column depending on the property's nested level; e.g. for properties nested once within a single parent selector (to column 5) the values are indented to column 29 (generally 3-4 Tabs), plus 1 Tab per nested level.
 
 Relational groups are [`display level` | `box style` | `type` | `content/interaction`]. **display level** groups the _invisible_ styling properties that determine element size, formatting, and spacing in the document flow (e.g. `box-sizing`, `float`, `height`, `margin`). **box style** groups the _visible_ styling properties that shape the element (`background`, `border`, `box-shadow`, `outline`). **type** groups font and text styles (`color`, `font-family`, `line-height`, `text-decoration`). **content/interaction** groups properties that affect user interaction and content insertion (`content`, `cursor`, `pointer-events`).
 
@@ -44,7 +44,7 @@ Namespaced properties may be [nested](http://sass-lang.com/documentation/file.SA
 
 ## nested selectors
 
-Nested selectors are sorted by type and relationship to the parent class, and inserted under the parent selector's property declarations; separated by two empty lines. Nested selectors abide by [Sass nesting rules](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#Nested_Rules "Sass documentation for nested rules"), and follow the above listed property/value formatting standards, with a single empty line between nested selector type groups.
+Nested selectors are sorted by type and relationship to the parent class, and inserted under the parent selector's property declarations; separated by 2 empty lines. Nested selectors abide by [Sass nesting rules](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#Nested_Rules "Sass documentation for nested rules"), and follow the above listed property/value formatting standards, with a single empty line between nested selector type groups.
 
 [Pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes "MDN documentation for 'pseudo-classes'") are first. Their arrangement depends on their impact on and importance to their parent, and depends on context (e.g. a group of list items whose static styles are defined according to their placement within the list might prioritize `:nth-of-type` pseudo-classes over `:hover`).
 
@@ -52,6 +52,7 @@ State-modifying classes follow. These may be integrated into pseudo-class select
 
 ```scss
 .c-example {
+    // [...]
     pointer-events:         none;
     
     
