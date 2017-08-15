@@ -1,22 +1,41 @@
-petra, by default, incorporates the [BEM](https://en.bem.info/methodology/quick-start/) namespacing and structuring methodology, and takes some notes from the expanded [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) (BEM / [ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528 "Inverted Triangle CSS")) naming convention.
+Petra, by default, incorporates the [BEM](https://en.bem.info/methodology/quick-start/) namespacing and structuring methodology, and takes some notes from the expanded [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) (BEM / [ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528 "Inverted Triangle CSS")) naming convention.
 
 These conventions are enforced and made accessible through configurable mixins and custom functions.
 
 
 # Functional SCSS
 
+Petra's internal functions and variables are prefixed with an underscore (e.g. `$_petra`). These utilities may be aliased to make them more accessible outside of their modules. Aliases are nested 1 level and 1 line beneath their parent utilities.
+
+```scss
+$_breakpoint-get-keys:      map-deep-keys($_breakpoint-get-path);
+    $breakpoints:           $_breakpoint-get-keys;
+
+@function blacken($color, $amount) {
+    @return mix(black, $color, $amount);
+}
+    @function shade($color, $amount) {
+        @return blacken($color, $amount);
+    }
+```
+
 ## variables/maps
 
 ## functions
 
+[Sass documentation for functions](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#Functions)  
+[Sass::Script::Functions / full listing of Sass functions](http://sass-lang.com/documentation/Sass/Script/Functions.html)
 
+Petra's custom functions are written in compact blocks and organized by area of effect. Variables for keyword arguments follow the example of built-in Sass functions, with names indicative of what type of argument is expected; for example, `$key` if the function is inspecting a map, `$num` or `$number` if evaluating a number or performing a mathematical operation. Abbreviation is typically reserved for sub-functions and other in-function operations.
+
+Function groups are spaced with 1 empty line between each function. Verbosely or unconventionally named functions may be aliased to make them more accessible to other Petra modules or to users. Function aliases use the same argument variables.
 
 ## mixins
 
 
 # Formal CSS
 
-The expectation is that petra will be compiled into compact or minified CSS alongside project code, so the source SCSS is written verbosely and formatted in scannable, well-spaced blocks. The framework is written in SCSS over Sass to ensure accessibility to a wider base, as Sass is a greater syntactical departure from conventional CSS.
+The expectation is that Petra will be compiled into compact or minified CSS alongside project code, so the source SCSS is written verbosely and formatted in scannable, well-spaced blocks. The framework is written in SCSS over Sass to ensure accessibility to a wider base, as Sass is a greater syntactical departure from conventional CSS (see the code examples in the [Sass Basics guide](http://sass-lang.com/guide)).
 
 ## selectors
 
@@ -58,7 +77,7 @@ Namespaced properties may be [nested](http://sass-lang.com/documentation/file.SA
 }
 ```
 
-\* Exceptions to this are cases wherein two properties could be considered so closely related that it makes practical sense to keep them together, such as `height` and `width`. In petra, `width` is placed under `height`, in contrast with the alphabetical convention. In cases where a width is declared but a height is not, `width` is placed as though `height` were present in the block, for consistency.
+\* Exceptions to this are cases wherein two properties could be considered so closely related that it makes practical sense to keep them together, such as `height` and `width`. In Petra, `width` is placed under `height`, in contrast with the alphabetical convention. In cases where a width is declared but a height is not, `width` is placed as though `height` were present in the block, for consistency.
 
 ## nested selectors
 
