@@ -28,7 +28,7 @@ $_breakpoint-get-keys:      map-deep-keys($_breakpoint-get-path);
 
 Petra's custom functions are written in compact blocks and organized by area of effect. Variables for keyword arguments follow the example of built-in Sass functions, with names indicative of what type of argument is expected; for example, `$key` if the function is inspecting a map, `$num` or `$number` if evaluating a number or performing a mathematical operation. Abbreviation is typically reserved for sub-functions and other in-function operations.
 
-Function groups are spaced with 1 empty line between each function. Verbosely or unconventionally named functions may be aliased to make them more accessible to other Petra modules or to users. Function aliases use the same argument variables.
+Function groups are spaced with 1 empty line between each function. Verbosely or unconventionally named functions may be aliased to make them more accessible to other Petra modules or to users. Function aliases use the same argument variables as their parent functions.
 
 ## mixins
 
