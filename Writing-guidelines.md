@@ -11,6 +11,7 @@ SassScript variables, maps, and functions are used to dynamically build the majo
 
 Petra's internal functions and variables are prefixed with an underscore (e.g. `$_petra`). These utilities may be aliased to make them more accessible outside of their modules, when useful. Aliases are nested 1 level and 1 line beneath their parent utilities, as shown below.
 
+Example:  
 ```scss
 $_breakpoint-get-keys:      map-deep-keys($_breakpoint-get-path);
     $breakpoints:           $_breakpoint-get-keys;
@@ -64,6 +65,7 @@ Relational groups are [`display level` | `box style` | `type` | `content/interac
 
 Namespaced properties may be [nested](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#Nested_Properties "Sass documentation for nested properties") to keep rules explicit. The closing bracket of a nested property group trails the last property to keep relational groups compact.
 
+Example:  
 ```scss
 .c-example {
     // display level
@@ -104,6 +106,7 @@ Nested selectors are sorted by type and relationship to the parent class, and in
 
 State-modifying classes follow. These may be integrated into pseudo-class selectors, as they often perform the same functions; the class selectors typically being applied dynamically via a frontend framework.
 
+Example:  
 ```scss
 .c-example {
     // [...]
