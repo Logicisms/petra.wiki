@@ -1,0 +1,5 @@
+```scss
+$petra-config-debugging: (
+    // ...
+);
+```
