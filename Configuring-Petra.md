@@ -30,7 +30,7 @@ Once added, import the config modules into your project. Modules can be imported
 Petra reads its configs front to back; first reading the custom config maps, then reading the internal config maps. Because of this, only keys that differ from their default values need be included in the custom config maps.
 
 
-## Config modules
+## Modules
 
 - [Configuring Debugging](https://github.com/Logicisms/petra/wiki/Configuring-Debugging)
 - [Configuring Features](https://github.com/Logicisms/petra/wiki/Configuring-Features)
