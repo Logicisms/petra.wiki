@@ -5,11 +5,11 @@
 [Wiki Home](https://github.com/Logicisms/petra/wiki)  
 
 [Configuring Petra](https://github.com/Logicisms/petra/wiki/Configuring-Petra)  
-&ensp; <small>[Configuring Debugging](https://github.com/Logicisms/petra/wiki/Configuring-Debugging)</small>  
-&ensp; <small>[Configuring Features](https://github.com/Logicisms/petra/wiki/Configuring-Features)</small>  
-&ensp; <small>[Configuring Layout](https://github.com/Logicisms/petra/wiki/Configuring-Layout)</small>  
-&ensp; <small>[Configuring Namespacing](https://github.com/Logicisms/petra/wiki/Configuring-Namespacing)</small>  
-&ensp; <small>[Configuring Typography](https://github.com/Logicisms/petra/wiki/Configuring-Typography)</small>  
-&ensp; <small>[Configuring Utilities](https://github.com/Logicisms/petra/wiki/Configuring-Utilities)</small>  
+&bull; &ensp; [Configuring Debugging](https://github.com/Logicisms/petra/wiki/Configuring-Debugging)  
+&bull; &ensp; [Configuring Features](https://github.com/Logicisms/petra/wiki/Configuring-Features)  
+&bull; &ensp; [Configuring Layout](https://github.com/Logicisms/petra/wiki/Configuring-Layout)  
+&bull; &ensp; [Configuring Namespacing](https://github.com/Logicisms/petra/wiki/Configuring-Namespacing)  
+&bull; &ensp; [Configuring Typography](https://github.com/Logicisms/petra/wiki/Configuring-Typography)  
+&bull; &ensp; [Configuring Utilities](https://github.com/Logicisms/petra/wiki/Configuring-Utilities)  
 
 [Contributing](https://github.com/Logicisms/petra/wiki/Contributing)
