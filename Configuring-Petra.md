@@ -33,7 +33,7 @@ If using the single import method, these modules must be imported before Petra, 
 ```
 
 
-## Config sections
+## Config modules
 
 - [Configuring Debugging](https://github.com/Logicisms/petra/wiki/Configuring-Debugging)
 - [Configuring Features](https://github.com/Logicisms/petra/wiki/Configuring-Features)
