@@ -1,36 +1,33 @@
-To begin, download Petra's [configs (archive)](https://github.com/Logicisms/petra-config/archive/master.zip) from the [petra-config](https://github.com/Logicisms/petra-config/) repository and add them to your project.
+## Getting started
 
-If using the layered import method for Petra, these modules can be imported at any point before Petra's tools layer in the cascade, e.g:
+Download Petra's [configs (zip)](https://github.com/Logicisms/petra-config/archive/master.zip) and add them to your source directory.
+
+Once added, import the config modules into your project. Modules can be imported at the top of your cascade, or at any point before Petra's _Tools_ layer, depending on which import method is being used:
 
 ```scss
+// importing above Petra's Tools layer; layered import
 @import
-    './node_modules/petra-sass/petra/00-resources',
     './node_modules/petra-sass/petra/01-settings',
 
     '01-settings/petra.debugging',
     '01-settings/petra.features',
-    '01-settings/petra.layout',
-    '01-settings/petra.namespacing',
-    '01-settings/petra.typography',
-    '01-settings/petra.utilities',
+    // ...
 
     './node_modules/petra-sass/petra/02-tools',
-    // ...
 ```
-
-If using the single import method, these modules must be imported before Petra, e.g:
 
 ```scss
-@import
-    '01-settings/petra.debugging',
-    '01-settings/petra.features',
-    '01-settings/petra.layout',
-    '01-settings/petra.namespacing',
-    '01-settings/petra.typography',
-    '01-settings/petra.utilities',
-
-    './node_modules/petra-sass/petra/petra';
+// importing above Petra; single import
+@import '01-settings/petra.debugging';
+@import '01-settings/petra.features';
+// ...
+@import './node_modules/petra-sass/petra/petra';
 ```
+
+
+## Customizing Petra
+
+Petra reads its configs front to back; first reading the custom config maps, then reading the internal config maps. Because of this, only keys that differ from their default values need be included in the custom config maps.
 
 
 ## Config modules
