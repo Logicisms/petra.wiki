@@ -1,3 +1,12 @@
+<style>
+    p {
+        margin-bottom: 8px;
+        padding-bottom: 8px;
+
+        border-bottom: 1px solid #e1e4e8;
+    }
+</style>
+
 [Petra](https://github.com/Logicisms/petra)  
 [Petra Configs](https://github.com/Logicisms/petra-config)  
 [Lithos](https://github.com/Logicisms/lithos)  
