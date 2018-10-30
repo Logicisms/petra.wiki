@@ -21,7 +21,7 @@ Once added, import the config modules into your project. Modules can be imported
 @import '01-settings/petra.debugging';
 @import '01-settings/petra.features';
 // ...
-@import './node_modules/petra-sass/petra/petra';
+@import './node_modules/petra-sass/petra';
 ```
 
 

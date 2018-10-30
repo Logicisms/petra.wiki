@@ -1,3 +1,5 @@
+> This document is outdated.
+
 Petra, by default, incorporates the [BEM](https://en.bem.info/methodology/quick-start/) namespacing and structuring methodology, and takes some notes from the expanded [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) (BEM / [ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528 "Inverted Triangle CSS")) naming convention.
 
 These conventions are enforced and made accessible through configurable mixins and custom functions.
@@ -77,12 +79,12 @@ Example:
         bottom:             1em;
         left:               auto; }
     padding:                0.5rem;
-    
+
     // box style
     background: {
         color:              $palette-primary; }
     border:                 0;
-    
+
     // type
     color:                  $palette-foreground;
     font: {
@@ -90,7 +92,7 @@ Example:
         size:               1em;
         weight:             inherit; }
     line-height:            1.125;
-    
+
     // content/interaction
     pointer-events:         none;
 }
@@ -111,8 +113,8 @@ Example:
 .c-example {
     // [...]
     pointer-events:         none;
-    
-    
+
+
     &:hover {
         background: {
             color:              $palette-secondary; }
@@ -135,4 +137,3 @@ Example:
 [CSS Wizardry / MindBEMding – getting your head ’round BEM syntax](https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)  
 [CSS Wizardry / BEMIT: Taking the BEM Naming Convention a Step Further](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/)  
 [stephenway / BEMIT Cheatsheet](https://gist.github.com/stephenway/a6145d9b4430e8c55a77)
-

@@ -1,3 +1,5 @@
+> This document is outdated.
+
 ### Map functions
 
 #### `map-deep-get($map, $keys...)`
@@ -79,4 +81,3 @@ Aliased by the `shade` function, which accepts the same arguments.
 
 Lightens the passed-in color by mixing it with white.
 Aliased by the `tint` function, which accepts the same arguments.
-
