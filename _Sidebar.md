@@ -1,6 +1,4 @@
-[Petra](https://github.com/Logicisms/petra)  
-[Petra Configs](https://github.com/Logicisms/petra-config)  
-[Lithos](https://github.com/Logicisms/lithos)  
+[Petra](https://github.com/Logicisms/petra)   
 
 [Wiki Home](https://github.com/Logicisms/petra/wiki)  
 
